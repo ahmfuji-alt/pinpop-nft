@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIN POP | NFT Collection</title>
+    <style>
+        :root {
+            --primary-pink: #ff6ac1;
+            --accent-blue: #00d2ff;
+            --bg-dark: #0f0f1a;
+            --card-bg: #1e1e2e;
+            --text-light: #f0f0f0;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            overflow-x: hidden;
+        }
+
+        /* ヘッダー */
+        header {
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(15, 15, 26, 0.9);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            height: 50px; /* ロゴ画像のサイズ調整 */
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-pink);
+        }
+
+        /* ヒーローセクション */
+        .hero {
+            text-align: center;
+            padding: 100px 5%;
+            background: radial-gradient(circle at center, #2d1b36 0%, #0f0f1a 70%);
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            background: linear-gradient(to right, var(--primary-pink), var(--accent-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-main {
+            padding: 15px 40px;
+            background: var(--primary-pink);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: 0 0 20px rgba(255, 106, 193, 0.5);
+            transition: 0.3s;
+        }
+
+        .btn-main:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(255, 106, 193, 0.8);
+        }
+
+        /* コレクション・グリッド */
+        .collection {
+            padding: 80px 5%;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .nft-card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: 0.4s;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .nft-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary-pink);
+        }
+
+        .nft-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .nft-info {
+            padding: 20px;
+        }
+
+        .nft-info h3 {
+            margin: 0;
+            font-size: 1.4rem;
+        }
+
+        .price {
+            color: var(--accent-blue);
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        /* フッター */
+        footer {
+            text-align: center;
+            padding: 50px;
+            border-top: 1px solid #333;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="Pin Popというロゴをピンクで作成して.jpg" alt="PIN POP Logo" class="logo">
+    <nav class="nav-links">
+        <a href="#">Explore</a>
+        <a href="#">Stats</a>
+        <a href="#">Create</a>
+        <a href="#">Connect Wallet</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Discover Rare Squirrels</h1>
+    <p>世界で最もカラフルなリスのNFTコレクション「PIN POP」へようこそ。</p>
+    <button class="btn-main">Mint Now</button>
+</section>
+
+<section class="collection">
+    <div class="grid">
+        <div class="nft-card">
+            <img src="ピンクにして.jpg" alt="Pink Squirrel">
+            <div class="nft-info">
+                <h3>PIN POP #001 (Sakura)</h3>
+                <p class="price">0.5 ETH</p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+        <div class="nft-card">
+            <img src="青色にして.jpg" alt="Blue Squirrel">
+            <div class="nft-info">
+                <h3>PIN POP #002 (Ocean)</h3>
+                <p class="price">0.45 ETH</p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+        <div class="nft-card">
+            <img src="紫にして.jpg" alt="Purple Squirrel">
+            <div class="nft-info">
+                <h3>PIN POP #003 (Galaxy)</h3>
+                <p class="price">0.6 ETH</p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+        <div class="nft-card">
+            <img src="金色にして.jpg" alt="Gold Squirrel">
+            <div class="nft-info">
+                <h3>PIN POP #004 (Legendary Gold)</h3>
+                <p class="price">2.0 ETH</p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 PIN POP Collection. All rights reserved.
+</footer>
+
+</body>
+</html>
